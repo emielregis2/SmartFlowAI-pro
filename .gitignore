@@ -1,0 +1,38 @@
+# Srodowisko i sekrety
+.env
+.env.local
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Wirtualne srodowisko
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Streamlit
+.streamlit/secrets.toml
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logi
+*.log
+
+# Skrypty deweloperskie SQL (wylaczanie RLS - tylko lokalnie!)
+disable_rls_*.sql
